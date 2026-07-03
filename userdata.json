@@ -1,0 +1,256 @@
+{
+  "chapter_read": {},
+  "chapter_done": {},
+  "wrong_book": [
+    {
+      "chapter": 5,
+      "q_idx": 16,
+      "type": "single",
+      "q": "Devin 是？",
+      "options": [
+        "独立 AI 软件工程师 Agent",
+        "聊天机器人",
+        "数据库",
+        "代码补全"
+      ],
+      "correct": 0,
+      "my_answer": 3,
+      "explain": "Cognition 出品。"
+    },
+    {
+      "chapter": 8,
+      "q_idx": 5,
+      "type": "multi",
+      "q": "AI 编程使用心法？",
+      "options": [
+        "Context 给足",
+        "小步迭代",
+        "Code Review",
+        "测试驱动"
+      ],
+      "correct": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "my_answer": [
+        1
+      ],
+      "explain": "全是。"
+    },
+    {
+      "chapter": 7,
+      "q_idx": 16,
+      "type": "single",
+      "q": "AI 起草邮件时要注意？",
+      "options": [
+        "收件人关系",
+        "语气",
+        "长度",
+        "以上都对"
+      ],
+      "correct": 3,
+      "my_answer": 2,
+      "explain": "全要考虑。"
+    },
+    {
+      "chapter": 2,
+      "q_idx": 2,
+      "type": "single",
+      "q": "模型参数量中 70B 代表？",
+      "options": [
+        "70 万",
+        "70 亿",
+        "700 亿",
+        "7000 亿"
+      ],
+      "correct": 2,
+      "my_answer": 3,
+      "explain": "B=Billion。"
+    },
+    {
+      "chapter": 1,
+      "q_idx": 22,
+      "type": "multi",
+      "q": "AI 不适合用在哪些场景？",
+      "options": [
+        "客服自动回复",
+        "核电站控制",
+        "医疗最终诊断",
+        "内容创作"
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "my_answer": [
+        1
+      ],
+      "explain": "高风险场景不适合 AI 独立决策。"
+    },
+    {
+      "chapter": 4,
+      "q_idx": 16,
+      "type": "single",
+      "q": "ARPU 属于哪类指标？",
+      "options": [
+        "效果",
+        "体验",
+        "商业",
+        "研发"
+      ],
+      "correct": 2,
+      "my_answer": 1,
+      "explain": "商业指标。"
+    },
+    {
+      "chapter": 9,
+      "q_idx": 17,
+      "type": "multi",
+      "q": "以下属于多模态模型？",
+      "options": [
+        "GPT-4o",
+        "Gemini 2",
+        "Claude 3.7",
+        "Word2Vec"
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "my_answer": [
+        2
+      ],
+      "explain": "前三个都是。"
+    },
+    {
+      "chapter": 6,
+      "q_idx": 13,
+      "type": "judge",
+      "q": "向量数据库存的是文字。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct": 1,
+      "my_answer": 0,
+      "explain": "存的是向量。"
+    },
+    {
+      "chapter": 4,
+      "q_idx": 11,
+      "type": "multi",
+      "q": "AI 适合的场景特征？",
+      "options": [
+        "大量重复脑力劳动",
+        "有数据积累",
+        "容忍少量错误",
+        "需 100% 准确"
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "my_answer": [
+        2
+      ],
+      "explain": "100% 不适合。"
+    },
+    {
+      "chapter": 1,
+      "q_idx": 33,
+      "type": "multi",
+      "q": "判断'当前 AI 是否能可靠完成某任务'时，PM 应考虑？",
+      "options": [
+        "容错空间大小",
+        "出错的代价",
+        "数据是否充足",
+        "是否会有人工兜底"
+      ],
+      "correct": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "my_answer": [
+        3
+      ],
+      "explain": "AI 落地必须综合考虑这 4 点。"
+    },
+    {
+      "chapter": 6,
+      "q_idx": 6,
+      "type": "multi",
+      "q": "RAG 的优化方向？",
+      "options": [
+        "切块策略",
+        "多路召回",
+        "Rerank",
+        "HyDE"
+      ],
+      "correct": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "my_answer": [
+        2
+      ],
+      "explain": "都是常用技巧。"
+    },
+    {
+      "chapter": 9,
+      "q_idx": 31,
+      "type": "single",
+      "q": "AI 产品最有效的降本第一招是？",
+      "options": [
+        "不接客户",
+        "模型混搭（简单查询用 GPT-4o-mini，复杂用 GPT-4o），平均成本可降 70%",
+        "解雇员工",
+        "停服务"
+      ],
+      "correct": 1,
+      "my_answer": 2,
+      "explain": "性价比最高且立竿见影。"
+    },
+    {
+      "chapter": 10,
+      "q_idx": 29,
+      "type": "single",
+      "q": "面试官问'你最近用得最多的 AI 产品是什么'，最佳回答是？",
+      "options": [
+        "不知道",
+        "选 1 个真用过的产品 + 3 个使用场景 + 1 个不满意点 + 改进建议",
+        "随便编",
+        "夸自己公司"
+      ],
+      "correct": 1,
+      "my_answer": 2,
+      "explain": "用产品视角分析才显出 PM 能力。"
+    },
+    {
+      "chapter": 3,
+      "q_idx": 12,
+      "type": "single",
+      "q": "以下哪个 Prompt 更好？",
+      "options": [
+        "写个文案",
+        "写一个 200 字小红书种草文案，目标 25-35 岁宝妈，强调安全",
+        "快",
+        "加油"
+      ],
+      "correct": 1,
+      "my_answer": 3,
+      "explain": "具体明确。"
+    }
+  ],
+  "exam_history": [],
+  "settings": {
+    "font_scale": 178
+  }
+}
